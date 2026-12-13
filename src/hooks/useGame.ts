@@ -1,6 +1,8 @@
-import { useCallback, useEffect, useReducer } from 'react'
+import { useCallback, useEffect, useReducer, useRef, useState } from 'react'
 import { questions as defaultQuestions } from '../data/questions'
 import { getTier, pickQuestions, scoreAnswer } from '../game/engine'
+import { playSound, resumeAudio, setAmbientTier, setMuted } from '../game/sound'
+import { tiers } from '../data/tiers'
 import type { Answer, Question, Tier } from '../types'
 
 export type GamePhase = 'idle' | 'playing' | 'tierUp' | 'gameOver'
@@ -129,6 +131,10 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
 
 export function useGame(questionBank: readonly Question[] = defaultQuestions) {
   const [state, dispatch] = useReducer(gameReducer, initialGameState)
+  const [muted, setMutedState] = useState(false)
+  const logCount = useRef(0)
+  const priorPhase = useRef<GamePhase>('idle')
+  const priorTime = useRef(20)
 
   useEffect(() => {
     if (state.phase !== 'playing') return
@@ -136,13 +142,40 @@ export function useGame(questionBank: readonly Question[] = defaultQuestions) {
     return () => window.clearInterval(timer)
   }, [state.phase])
 
-  const start = useCallback(() => dispatch({ type: 'start', questions: questionBank }), [questionBank])
-  const submit = useCallback((input: string) => dispatch({ type: 'submit', input }), [])
+  useEffect(() => {
+    if (state.log.length > logCount.current) {
+      const entry = state.log.at(-1)!
+      if (entry.status === 'correct') playSound(entry.points >= 400 ? 'rare' : 'correct')
+      if (entry.status === 'wrong') playSound('wrong')
+      if (entry.status === 'timeout') playSound('timeout')
+      logCount.current = state.log.length
+    }
+    if (state.phase === 'idle') logCount.current = 0
+  }, [state.log, state.phase])
+
+  useEffect(() => {
+    if (state.phase === 'tierUp' && priorPhase.current !== 'tierUp') playSound('tierUp')
+    if (state.phase === 'gameOver' && priorPhase.current !== 'gameOver') playSound(state.altitude >= tiers.at(-1)!.altitude ? 'victory' : 'gameOver')
+    priorPhase.current = state.phase
+  }, [state.altitude, state.phase])
+
+  useEffect(() => {
+    if (state.phase === 'playing' && state.timeLeft <= 5 && state.timeLeft < priorTime.current) playSound('tick')
+    priorTime.current = state.timeLeft
+  }, [state.phase, state.timeLeft])
+
+  useEffect(() => {
+    if (state.phase !== 'idle') setAmbientTier(tiers.findIndex((tier) => tier.altitude === getTier(state.altitude).altitude))
+  }, [state.altitude, state.phase])
+
+  const start = useCallback(() => { resumeAudio(); dispatch({ type: 'start', questions: questionBank }) }, [questionBank])
+  const submit = useCallback((input: string) => { resumeAudio(); dispatch({ type: 'submit', input }) }, [])
   const timeout = useCallback(() => dispatch({ type: 'timeout' }), [])
   const next = useCallback(() => dispatch({ type: 'next' }), [])
   const dismissTierUp = useCallback(() => dispatch({ type: 'dismissTierUp' }), [])
+  const toggleMute = useCallback(() => { resumeAudio(); setMutedState((value) => { setMuted(!value); return !value }) }, [])
 
-  return { state, start, submit, timeout, next, dismissTierUp }
+  return { state, start, submit, timeout, next, dismissTierUp, muted, toggleMute }
 }
 
 export type { Tier }
