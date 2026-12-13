@@ -1,0 +1,2 @@
+type LivesProps = { lives: number }
+export function Lives({ lives }: LivesProps) { return <div className="flex items-center gap-1.5 border border-white/10 bg-[#071221]/90 px-2 py-1" aria-label={`${lives} lives remaining`}><span className="mr-1 text-[9px] font-semibold uppercase tracking-[0.2em] text-white/45">Hull</span>{[0, 1, 2].map((life) => <span aria-hidden="true" className={life < lives ? 'text-[#ff4f87]' : 'text-white/15'} key={life}>■</span>)}</div> }

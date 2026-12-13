@@ -1,0 +1,2456 @@
+[
+ {
+  "id": "q001",
+  "prompt": "Name a character who has lifted Mjolnir (comics or MCU).",
+  "category": "comics",
+  "answers": [
+   {
+    "name": "Thor",
+    "aliases": [
+     "thor odinson"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Captain America",
+    "aliases": [
+     "cap",
+     "steve rogers"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Vision",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Jane Foster",
+    "aliases": [
+     "jane",
+     "mighty thor"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Odin",
+    "aliases": [
+     "allfather"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Eric Masterson",
+    "aliases": [
+     "thunderstrike"
+    ],
+    "points": 450
+   },
+   {
+    "name": "Beta Ray Bill",
+    "aliases": [
+     "beta ray"
+    ],
+    "points": 500
+   }
+  ]
+ },
+ {
+  "id": "q002",
+  "prompt": "Name an Infinity Stone.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Power Stone",
+    "aliases": [
+     "power",
+     "orb"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Space Stone",
+    "aliases": [
+     "space",
+     "tesseract"
+    ],
+    "points": 70
+   },
+   {
+    "name": "Mind Stone",
+    "aliases": [
+     "mind",
+     "scepter"
+    ],
+    "points": 90
+   },
+   {
+    "name": "Reality Stone",
+    "aliases": [
+     "reality",
+     "aether"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Time Stone",
+    "aliases": [
+     "time",
+     "eye of agamotto"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Soul Stone",
+    "aliases": [
+     "soul"
+    ],
+    "points": 200
+   }
+  ]
+ },
+ {
+  "id": "q003",
+  "prompt": "Name an Avenger from the first Avengers film (2012).",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Iron Man",
+    "aliases": [
+     "tony stark"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Captain America",
+    "aliases": [
+     "cap",
+     "steve rogers"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Thor",
+    "aliases": [],
+    "points": 60
+   },
+   {
+    "name": "Hulk",
+    "aliases": [
+     "bruce banner"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Black Widow",
+    "aliases": [
+     "natasha romanoff",
+     "natasha"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Hawkeye",
+    "aliases": [
+     "clint barton",
+     "clint"
+    ],
+    "points": 150
+   }
+  ]
+ },
+ {
+  "id": "q004",
+  "prompt": "Name a Spider-Man villain who has appeared in live action.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Green Goblin",
+    "aliases": [
+     "norman osborn",
+     "goblin"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Doctor Octopus",
+    "aliases": [
+     "doc ock",
+     "otto octavius"
+    ],
+    "points": 70
+   },
+   {
+    "name": "Venom",
+    "aliases": [
+     "eddie brock"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Sandman",
+    "aliases": [
+     "flint marko"
+    ],
+    "points": 130
+   },
+   {
+    "name": "Lizard",
+    "aliases": [
+     "curt connors",
+     "dr connors"
+    ],
+    "points": 130
+   },
+   {
+    "name": "Electro",
+    "aliases": [
+     "max dillon"
+    ],
+    "points": 140
+   },
+   {
+    "name": "Vulture",
+    "aliases": [
+     "adrian toomes"
+    ],
+    "points": 140
+   },
+   {
+    "name": "Mysterio",
+    "aliases": [
+     "quentin beck"
+    ],
+    "points": 160
+   },
+   {
+    "name": "Rhino",
+    "aliases": [
+     "aleksei sytsevich"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Kraven the Hunter",
+    "aliases": [
+     "kraven"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Shocker",
+    "aliases": [
+     "herman schultz"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Scorpion",
+    "aliases": [
+     "mac gargan"
+    ],
+    "points": 400
+   }
+  ]
+ },
+ {
+  "id": "q005",
+  "prompt": "Name a member of the original 1963 X-Men.",
+  "category": "xmen",
+  "answers": [
+   {
+    "name": "Cyclops",
+    "aliases": [
+     "scott summers"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Professor X",
+    "aliases": [
+     "charles xavier",
+     "xavier",
+     "professor"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Jean Grey",
+    "aliases": [
+     "marvel girl"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Beast",
+    "aliases": [
+     "hank mccoy"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Iceman",
+    "aliases": [
+     "bobby drake"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Angel",
+    "aliases": [
+     "warren worthington",
+     "archangel"
+    ],
+    "points": 300
+   }
+  ]
+ },
+ {
+  "id": "q006",
+  "prompt": "Name a Guardians of the Galaxy member from the MCU films.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Star-Lord",
+    "aliases": [
+     "peter quill",
+     "quill",
+     "starlord"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Groot",
+    "aliases": [],
+    "points": 50
+   },
+   {
+    "name": "Gamora",
+    "aliases": [],
+    "points": 60
+   },
+   {
+    "name": "Drax",
+    "aliases": [
+     "drax the destroyer"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Rocket",
+    "aliases": [
+     "rocket raccoon"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Mantis",
+    "aliases": [],
+    "points": 150
+   },
+   {
+    "name": "Nebula",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Adam Warlock",
+    "aliases": [
+     "adam"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Kraglin",
+    "aliases": [
+     "kraglin obfonteri"
+    ],
+    "points": 400
+   },
+   {
+    "name": "Cosmo",
+    "aliases": [
+     "cosmo the spacedog"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q007",
+  "prompt": "Name a character from Netflix's Daredevil series.",
+  "category": "street",
+  "answers": [
+   {
+    "name": "Daredevil",
+    "aliases": [
+     "matt murdock",
+     "matt"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Kingpin",
+    "aliases": [
+     "wilson fisk",
+     "fisk"
+    ],
+    "points": 80
+   },
+   {
+    "name": "Foggy Nelson",
+    "aliases": [
+     "foggy"
+    ],
+    "points": 70
+   },
+   {
+    "name": "Karen Page",
+    "aliases": [
+     "karen"
+    ],
+    "points": 90
+   },
+   {
+    "name": "Bullseye",
+    "aliases": [
+     "benjamin poindexter",
+     "poindexter"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Elektra",
+    "aliases": [
+     "elektra natchios"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Punisher",
+    "aliases": [
+     "frank castle"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Claire Temple",
+    "aliases": [
+     "claire"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Stick",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Madame Gao",
+    "aliases": [
+     "gao"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Nobu",
+    "aliases": [
+     "nobu yoshioka"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Vanessa Fisk",
+    "aliases": [
+     "vanessa"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Turk Barrett",
+    "aliases": [
+     "turk"
+    ],
+    "points": 450
+   },
+   {
+    "name": "Melvin Potter",
+    "aliases": [
+     "gladiator",
+     "potter"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q008",
+  "prompt": "Name a villain from the Thor films.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Loki",
+    "aliases": [],
+    "points": 50
+   },
+   {
+    "name": "Hela",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Malekith",
+    "aliases": [
+     "malekith the accursed"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Gorr",
+    "aliases": [
+     "gorr the god butcher"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Surtur",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Laufey",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Destroyer",
+    "aliases": [
+     "the destroyer"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Kurse",
+    "aliases": [
+     "algrim"
+    ],
+    "points": 400
+   }
+  ]
+ },
+ {
+  "id": "q009",
+  "prompt": "Name a Wakandan character from the MCU.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "T'Challa",
+    "aliases": [
+     "tchalla",
+     "black panther"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Shuri",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "name": "Okoye",
+    "aliases": [],
+    "points": 90
+   },
+   {
+    "name": "Nakia",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Killmonger",
+    "aliases": [
+     "erik stevens"
+    ],
+    "points": 150
+   },
+   {
+    "name": "M'Baku",
+    "aliases": [
+     "mbaku"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Ramonda",
+    "aliases": [],
+    "points": 150
+   },
+   {
+    "name": "W'Kabi",
+    "aliases": [
+     "wkabi"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Zuri",
+    "aliases": [],
+    "points": 450
+   },
+   {
+    "name": "Ayo",
+    "aliases": [],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q010",
+  "prompt": "Name a Fantastic Four villain from the comics.",
+  "category": "comics",
+  "answers": [
+   {
+    "name": "Doctor Doom",
+    "aliases": [
+     "doom",
+     "victor von doom"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Galactus",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Namor",
+    "aliases": [
+     "sub-mariner"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Mole Man",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Annihilus",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Super-Skrull",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Puppet Master",
+    "aliases": [],
+    "points": 400
+   },
+   {
+    "name": "Wizard",
+    "aliases": [
+     "the wizard"
+    ],
+    "points": 450
+   },
+   {
+    "name": "Diablo",
+    "aliases": [
+     "alchemist diablo"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q011",
+  "prompt": "Name a Marvel character with adamantium in their body.",
+  "category": "xmen",
+  "answers": [
+   {
+    "name": "Wolverine",
+    "aliases": [
+     "logan",
+     "james howlett"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Ultron",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "X-23",
+    "aliases": [
+     "laura kinney",
+     "laura"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Bullseye",
+    "aliases": [],
+    "points": 350
+   },
+   {
+    "name": "Lady Deathstrike",
+    "aliases": [
+     "yuriko oyama",
+     "deathstrike"
+    ],
+    "points": 400
+   },
+   {
+    "name": "Cyber",
+    "aliases": [],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q012",
+  "prompt": "Name a mutant from the live-action X-Men films.",
+  "category": "xmen",
+  "answers": [
+   {
+    "name": "Wolverine",
+    "aliases": [
+     "logan"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Professor X",
+    "aliases": [
+     "charles xavier",
+     "xavier"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Magneto",
+    "aliases": [
+     "erik lehnsherr"
+    ],
+    "points": 70
+   },
+   {
+    "name": "Storm",
+    "aliases": [
+     "ororo munroe"
+    ],
+    "points": 80
+   },
+   {
+    "name": "Cyclops",
+    "aliases": [
+     "scott summers"
+    ],
+    "points": 90
+   },
+   {
+    "name": "Mystique",
+    "aliases": [
+     "raven darkholme"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Rogue",
+    "aliases": [
+     "anna marie"
+    ],
+    "points": 110
+   },
+   {
+    "name": "Beast",
+    "aliases": [
+     "hank mccoy"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Jean Grey",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Deadpool",
+    "aliases": [
+     "wade wilson"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Nightcrawler",
+    "aliases": [
+     "kurt wagner"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Iceman",
+    "aliases": [
+     "bobby drake"
+    ],
+    "points": 160
+   },
+   {
+    "name": "Gambit",
+    "aliases": [
+     "remy lebeau"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Colossus",
+    "aliases": [
+     "piotr rasputin"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Quicksilver",
+    "aliases": [
+     "peter maximoff"
+    ],
+    "points": 220
+   },
+   {
+    "name": "Cable",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Angel",
+    "aliases": [
+     "archangel"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Psylocke",
+    "aliases": [
+     "betsy braddock"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Havok",
+    "aliases": [
+     "alex summers"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Pyro",
+    "aliases": [
+     "john allerdyce"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Toad",
+    "aliases": [],
+    "points": 350
+   }
+  ]
+ },
+ {
+  "id": "q013",
+  "prompt": "Name a member of the Sinister Six (any lineup).",
+  "category": "comics",
+  "answers": [
+   {
+    "name": "Doctor Octopus",
+    "aliases": [
+     "doc ock",
+     "otto octavius"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Sandman",
+    "aliases": [
+     "flint marko"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Electro",
+    "aliases": [
+     "max dillon"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Vulture",
+    "aliases": [
+     "adrian toomes"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Mysterio",
+    "aliases": [
+     "quentin beck"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Kraven the Hunter",
+    "aliases": [
+     "kraven"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Rhino",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Shocker",
+    "aliases": [
+     "herman schultz"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Hydro-Man",
+    "aliases": [
+     "hydroman"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q014",
+  "prompt": "Name someone who has been Captain America (comics or MCU).",
+  "category": "comics",
+  "answers": [
+   {
+    "name": "Steve Rogers",
+    "aliases": [
+     "steve",
+     "cap"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Sam Wilson",
+    "aliases": [
+     "falcon",
+     "sam"
+    ],
+    "points": 80
+   },
+   {
+    "name": "Bucky Barnes",
+    "aliases": [
+     "bucky",
+     "winter soldier"
+    ],
+    "points": 100
+   },
+   {
+    "name": "John Walker",
+    "aliases": [
+     "us agent",
+     "u.s. agent"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Peggy Carter",
+    "aliases": [
+     "captain carter",
+     "peggy"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Isaiah Bradley",
+    "aliases": [
+     "isaiah"
+    ],
+    "points": 400
+   },
+   {
+    "name": "William Burnside",
+    "aliases": [
+     "burnside"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q015",
+  "prompt": "Name a Marvel Studios series or special on Disney+.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Loki",
+    "aliases": [],
+    "points": 60
+   },
+   {
+    "name": "WandaVision",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "name": "The Falcon and the Winter Soldier",
+    "aliases": [
+     "falcon and the winter soldier",
+     "tfatws"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Hawkeye",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Moon Knight",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Ms. Marvel",
+    "aliases": [
+     "ms marvel"
+    ],
+    "points": 150
+   },
+   {
+    "name": "She-Hulk",
+    "aliases": [
+     "she hulk"
+    ],
+    "points": 180
+   },
+   {
+    "name": "Agatha All Along",
+    "aliases": [
+     "agatha"
+    ],
+    "points": 200
+   },
+   {
+    "name": "What If",
+    "aliases": [
+     "what if...?"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Daredevil: Born Again",
+    "aliases": [
+     "born again"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Secret Invasion",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Echo",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Ironheart",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Werewolf by Night",
+    "aliases": [],
+    "points": 450
+   },
+   {
+    "name": "I Am Groot",
+    "aliases": [],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q016",
+  "prompt": "Name a Hulk or Hulk-family character from the comics.",
+  "category": "comics",
+  "answers": [
+   {
+    "name": "Bruce Banner",
+    "aliases": [
+     "hulk",
+     "banner"
+    ],
+    "points": 50
+   },
+   {
+    "name": "She-Hulk",
+    "aliases": [
+     "jennifer walters",
+     "she hulk"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Red Hulk",
+    "aliases": [
+     "thunderbolt ross",
+     "general ross"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Joe Fixit",
+    "aliases": [
+     "grey hulk",
+     "gray hulk"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Skaar",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Amadeus Cho",
+    "aliases": [
+     "totally awesome hulk"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Rick Jones",
+    "aliases": [
+     "a-bomb",
+     "abomb"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Devil Hulk",
+    "aliases": [],
+    "points": 400
+   },
+   {
+    "name": "Lyra",
+    "aliases": [],
+    "points": 450
+   },
+   {
+    "name": "Hiro-Kala",
+    "aliases": [
+     "hiro kala"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q017",
+  "prompt": "Name a member of the Eternals from the 2021 film.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Sersi",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Ikaris",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Thena",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Ajak",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Makkari",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Kingo",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Gilgamesh",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Phastos",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Druig",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Sprite",
+    "aliases": [],
+    "points": 350
+   }
+  ]
+ },
+ {
+  "id": "q018",
+  "prompt": "Name a cosmic being from the Marvel comics.",
+  "category": "comics",
+  "answers": [
+   {
+    "name": "Galactus",
+    "aliases": [],
+    "points": 60
+   },
+   {
+    "name": "Uatu the Watcher",
+    "aliases": [
+     "watcher",
+     "uatu"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Eternity",
+    "aliases": [],
+    "points": 150
+   },
+   {
+    "name": "Living Tribunal",
+    "aliases": [
+     "tribunal"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Celestials",
+    "aliases": [
+     "celestial",
+     "arishem"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Death",
+    "aliases": [
+     "lady death",
+     "mistress death"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Infinity",
+    "aliases": [],
+    "points": 400
+   },
+   {
+    "name": "Knull",
+    "aliases": [],
+    "points": 400
+   },
+   {
+    "name": "Oblivion",
+    "aliases": [],
+    "points": 450
+   },
+   {
+    "name": "Lord Chaos",
+    "aliases": [
+     "chaos"
+    ],
+    "points": 450
+   },
+   {
+    "name": "Master Order",
+    "aliases": [
+     "order"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q019",
+  "prompt": "Name a member of the Thunderbolts from the 2025 film.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Yelena Belova",
+    "aliases": [
+     "yelena"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Bucky Barnes",
+    "aliases": [
+     "bucky",
+     "winter soldier"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Red Guardian",
+    "aliases": [
+     "alexei shostakov",
+     "alexei"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Ghost",
+    "aliases": [
+     "ava starr"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Taskmaster",
+    "aliases": [
+     "antonia dreykov"
+    ],
+    "points": 250
+   },
+   {
+    "name": "U.S. Agent",
+    "aliases": [
+     "john walker",
+     "us agent"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Bob",
+    "aliases": [
+     "sentry",
+     "void",
+     "robert reynolds"
+    ],
+    "points": 300
+   }
+  ]
+ },
+ {
+  "id": "q020",
+  "prompt": "Name a Spider-hero (any Spider-person from comics or films).",
+  "category": "comics",
+  "answers": [
+   {
+    "name": "Peter Parker",
+    "aliases": [
+     "spider-man",
+     "spiderman"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Miles Morales",
+    "aliases": [
+     "miles"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Gwen Stacy",
+    "aliases": [
+     "spider-gwen",
+     "ghost-spider"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Miguel O'Hara",
+    "aliases": [
+     "spider-man 2099",
+     "miguel"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Jessica Drew",
+    "aliases": [
+     "spider-woman"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Ben Reilly",
+    "aliases": [
+     "scarlet spider"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Spider-Ham",
+    "aliases": [
+     "peter porker"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Peni Parker",
+    "aliases": [
+     "sp//dr"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Spider-Man Noir",
+    "aliases": [
+     "noir"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Cindy Moon",
+    "aliases": [
+     "silk"
+    ],
+    "points": 400
+   },
+   {
+    "name": "Kaine Parker",
+    "aliases": [
+     "kaine"
+    ],
+    "points": 450
+   },
+   {
+    "name": "Pavitr Prabhakar",
+    "aliases": [
+     "spider-man india"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q021",
+  "prompt": "Name a member of X-Force (any era, comics).",
+  "category": "xmen",
+  "answers": [
+   {
+    "name": "Cable",
+    "aliases": [
+     "nathan summers"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Deadpool",
+    "aliases": [
+     "wade wilson"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Wolverine",
+    "aliases": [
+     "logan"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Colossus",
+    "aliases": [
+     "piotr rasputin"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Domino",
+    "aliases": [],
+    "points": 150
+   },
+   {
+    "name": "Psylocke",
+    "aliases": [
+     "betsy braddock"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Cannonball",
+    "aliases": [
+     "sam guthrie"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Warpath",
+    "aliases": [
+     "james proudstar"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Sunspot",
+    "aliases": [
+     "roberto da costa"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Shatterstar",
+    "aliases": [],
+    "points": 350
+   },
+   {
+    "name": "Boom-Boom",
+    "aliases": [
+     "tabitha smith"
+    ],
+    "points": 400
+   },
+   {
+    "name": "Feral",
+    "aliases": [],
+    "points": 450
+   },
+   {
+    "name": "Rictor",
+    "aliases": [
+     "julio richter"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q022",
+  "prompt": "Name a Hellfire Club member from the comics.",
+  "category": "xmen",
+  "answers": [
+   {
+    "name": "Emma Frost",
+    "aliases": [
+     "white queen"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Sebastian Shaw",
+    "aliases": [
+     "shaw",
+     "black king"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Jean Grey",
+    "aliases": [
+     "black queen",
+     "dark phoenix"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Selene",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Mastermind",
+    "aliases": [
+     "jason wyngarde"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Donald Pierce",
+    "aliases": [
+     "white bishop"
+    ],
+    "points": 400
+   },
+   {
+    "name": "Harry Leland",
+    "aliases": [
+     "black bishop"
+    ],
+    "points": 450
+   },
+   {
+    "name": "Tessa",
+    "aliases": [
+     "sage"
+    ],
+    "points": 450
+   },
+   {
+    "name": "Madelyne Pryor",
+    "aliases": [
+     "goblin queen"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q023",
+  "prompt": "Name a street-level Marvel hero.",
+  "category": "street",
+  "answers": [
+   {
+    "name": "Daredevil",
+    "aliases": [
+     "matt murdock"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Punisher",
+    "aliases": [
+     "frank castle"
+    ],
+    "points": 70
+   },
+   {
+    "name": "Luke Cage",
+    "aliases": [
+     "power man"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Iron Fist",
+    "aliases": [
+     "danny rand"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Jessica Jones",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Moon Knight",
+    "aliases": [
+     "marc spector"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Elektra",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Blade",
+    "aliases": [
+     "eric brooks"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Ghost Rider",
+    "aliases": [
+     "johnny blaze",
+     "robbie reyes"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Shang-Chi",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Misty Knight",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Cloak and Dagger",
+    "aliases": [
+     "cloak",
+     "dagger"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Black Cat",
+    "aliases": [
+     "felicia hardy"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Echo",
+    "aliases": [
+     "maya lopez"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Hellcat",
+    "aliases": [
+     "patsy walker"
+    ],
+    "points": 400
+   },
+   {
+    "name": "White Tiger",
+    "aliases": [
+     "ava ayala"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q024",
+  "prompt": "Name a Spider-Man supporting character.",
+  "category": "street",
+  "answers": [
+   {
+    "name": "Aunt May",
+    "aliases": [
+     "may parker"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Mary Jane",
+    "aliases": [
+     "mj",
+     "mary jane watson"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Gwen Stacy",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "name": "Harry Osborn",
+    "aliases": [
+     "harry"
+    ],
+    "points": 90
+   },
+   {
+    "name": "J. Jonah Jameson",
+    "aliases": [
+     "jjj",
+     "jameson",
+     "jonah jameson"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Uncle Ben",
+    "aliases": [
+     "ben parker"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Ned Leeds",
+    "aliases": [
+     "ned"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Flash Thompson",
+    "aliases": [
+     "flash"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Betty Brant",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Black Cat",
+    "aliases": [
+     "felicia hardy"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Robbie Robertson",
+    "aliases": [
+     "robbie"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Liz Allan",
+    "aliases": [
+     "liz"
+    ],
+    "points": 350
+   },
+   {
+    "name": "George Stacy",
+    "aliases": [
+     "captain stacy"
+    ],
+    "points": 400
+   }
+  ]
+ },
+ {
+  "id": "q025",
+  "prompt": "Name an Inhuman from the comics.",
+  "category": "comics",
+  "answers": [
+   {
+    "name": "Black Bolt",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Medusa",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Crystal",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Ms. Marvel",
+    "aliases": [
+     "kamala khan",
+     "ms marvel"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Lockjaw",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Gorgon",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Karnak",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Quake",
+    "aliases": [
+     "daisy johnson",
+     "skye"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Triton",
+    "aliases": [],
+    "points": 350
+   },
+   {
+    "name": "Maximus",
+    "aliases": [
+     "maximus the mad"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Lincoln Campbell",
+    "aliases": [
+     "lincoln"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q026",
+  "prompt": "Name a live-action Marvel film released before Iron Man (2008).",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Spider-Man",
+    "aliases": [
+     "spider-man 2002"
+    ],
+    "points": 50
+   },
+   {
+    "name": "X-Men",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "name": "Blade",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Fantastic Four",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Daredevil",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "X2",
+    "aliases": [
+     "x-men united"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Hulk",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Blade II",
+    "aliases": [],
+    "points": 150
+   },
+   {
+    "name": "The Punisher",
+    "aliases": [
+     "punisher"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Ghost Rider",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "X-Men: The Last Stand",
+    "aliases": [
+     "last stand"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Elektra",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Blade: Trinity",
+    "aliases": [
+     "trinity"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Fantastic Four: Rise of the Silver Surfer",
+    "aliases": [
+     "rise of the silver surfer"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Howard the Duck",
+    "aliases": [],
+    "points": 350
+   },
+   {
+    "name": "Captain America (1990)",
+    "aliases": [],
+    "points": 450
+   },
+   {
+    "name": "Man-Thing",
+    "aliases": [],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q027",
+  "prompt": "Name a character from the Doctor Strange films.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Stephen Strange",
+    "aliases": [
+     "doctor strange",
+     "dr strange"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Wong",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Mordo",
+    "aliases": [
+     "karl mordo"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Ancient One",
+    "aliases": [
+     "the ancient one"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Kaecilius",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Christine Palmer",
+    "aliases": [
+     "christine"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Dormammu",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Wanda Maximoff",
+    "aliases": [
+     "scarlet witch",
+     "wanda"
+    ],
+    "points": 200
+   },
+   {
+    "name": "America Chavez",
+    "aliases": [
+     "america"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Clea",
+    "aliases": [],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q028",
+  "prompt": "Name an MCU villain from Phases 1 to 3.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Loki",
+    "aliases": [],
+    "points": 50
+   },
+   {
+    "name": "Thanos",
+    "aliases": [],
+    "points": 50
+   },
+   {
+    "name": "Ultron",
+    "aliases": [],
+    "points": 70
+   },
+   {
+    "name": "Red Skull",
+    "aliases": [
+     "johann schmidt"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Killmonger",
+    "aliases": [
+     "erik stevens"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Hela",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Vulture",
+    "aliases": [
+     "adrian toomes"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Mysterio",
+    "aliases": [
+     "quentin beck"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Ego",
+    "aliases": [],
+    "points": 150
+   },
+   {
+    "name": "Ronan",
+    "aliases": [
+     "ronan the accuser"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Whiplash",
+    "aliases": [
+     "ivan vanko"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Iron Monger",
+    "aliases": [
+     "obadiah stane"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Aldrich Killian",
+    "aliases": [
+     "killian"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Malekith",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Zemo",
+    "aliases": [
+     "helmut zemo"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Kaecilius",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Dormammu",
+    "aliases": [],
+    "points": 250
+   },
+   {
+    "name": "Abomination",
+    "aliases": [
+     "emil blonsky"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Ghost",
+    "aliases": [
+     "ava starr"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Ebony Maw",
+    "aliases": [],
+    "points": 350
+   },
+   {
+    "name": "Yellowjacket",
+    "aliases": [
+     "darren cross"
+    ],
+    "points": 400
+   },
+   {
+    "name": "Justin Hammer",
+    "aliases": [
+     "hammer"
+    ],
+    "points": 450
+   }
+  ]
+ },
+ {
+  "id": "q029",
+  "prompt": "Name a mutant villain from the comics.",
+  "category": "xmen",
+  "answers": [
+   {
+    "name": "Magneto",
+    "aliases": [
+     "erik lehnsherr"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Mystique",
+    "aliases": [
+     "raven darkholme"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Sabretooth",
+    "aliases": [
+     "victor creed"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Juggernaut",
+    "aliases": [
+     "cain marko"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Apocalypse",
+    "aliases": [
+     "en sabah nur"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Mr. Sinister",
+    "aliases": [
+     "mister sinister",
+     "nathaniel essex"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Omega Red",
+    "aliases": [],
+    "points": 300
+   },
+   {
+    "name": "Blob",
+    "aliases": [
+     "fred dukes"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Toad",
+    "aliases": [
+     "mortimer toynbee"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Pyro",
+    "aliases": [
+     "john allerdyce"
+    ],
+    "points": 350
+   },
+   {
+    "name": "Selene",
+    "aliases": [],
+    "points": 350
+   },
+   {
+    "name": "Mastermind",
+    "aliases": [
+     "jason wyngarde"
+    ],
+    "points": 400
+   },
+   {
+    "name": "Exodus",
+    "aliases": [],
+    "points": 400
+   }
+  ]
+ },
+ {
+  "id": "q030",
+  "prompt": "Name a film from the MCU Infinity Saga.",
+  "category": "mcu",
+  "answers": [
+   {
+    "name": "Iron Man",
+    "aliases": [],
+    "points": 50
+   },
+   {
+    "name": "The Avengers",
+    "aliases": [
+     "avengers"
+    ],
+    "points": 50
+   },
+   {
+    "name": "Avengers: Infinity War",
+    "aliases": [
+     "infinity war"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Avengers: Endgame",
+    "aliases": [
+     "endgame"
+    ],
+    "points": 60
+   },
+   {
+    "name": "Thor: Ragnarok",
+    "aliases": [
+     "ragnarok"
+    ],
+    "points": 80
+   },
+   {
+    "name": "Black Panther",
+    "aliases": [],
+    "points": 80
+   },
+   {
+    "name": "Captain America: The Winter Soldier",
+    "aliases": [
+     "winter soldier"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Guardians of the Galaxy",
+    "aliases": [],
+    "points": 100
+   },
+   {
+    "name": "Captain America: Civil War",
+    "aliases": [
+     "civil war"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Captain America: The First Avenger",
+    "aliases": [
+     "first avenger"
+    ],
+    "points": 100
+   },
+   {
+    "name": "Doctor Strange",
+    "aliases": [],
+    "points": 120
+   },
+   {
+    "name": "Avengers: Age of Ultron",
+    "aliases": [
+     "age of ultron"
+    ],
+    "points": 120
+   },
+   {
+    "name": "Ant-Man",
+    "aliases": [],
+    "points": 150
+   },
+   {
+    "name": "Captain Marvel",
+    "aliases": [],
+    "points": 150
+   },
+   {
+    "name": "Spider-Man: Homecoming",
+    "aliases": [
+     "homecoming"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Guardians of the Galaxy Vol. 2",
+    "aliases": [
+     "guardians 2"
+    ],
+    "points": 150
+   },
+   {
+    "name": "Spider-Man: Far From Home",
+    "aliases": [
+     "far from home"
+    ],
+    "points": 200
+   },
+   {
+    "name": "Iron Man 2",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "Iron Man 3",
+    "aliases": [],
+    "points": 200
+   },
+   {
+    "name": "The Incredible Hulk",
+    "aliases": [
+     "incredible hulk"
+    ],
+    "points": 250
+   },
+   {
+    "name": "Thor: The Dark World",
+    "aliases": [
+     "dark world"
+    ],
+    "points": 300
+   },
+   {
+    "name": "Ant-Man and the Wasp",
+    "aliases": [],
+    "points": 350
+   },
+   {
+    "name": "Thor",
+    "aliases": [],
+    "points": 70
+   }
+  ]
+ }
+]
